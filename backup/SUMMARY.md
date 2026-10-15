@@ -63,5 +63,6 @@
   * [10 -  Publicar o Resultado da Sessão no Registro de Preços](servidor/manual-weblic/10-publicar-o-resultado-da-sessao-no-registro-de-precos.md)
   * [11- Cadastrar uma Dispensa de Licitação?](servidor/manual-weblic/11-cadastrar-uma-dispensa-de-licitacao.md)
   * [12- Cadastrar o Resultado de uma Dispensa de Licitação sem Cotação](servidor/manual-weblic/12-cadastrar-o-resultado-de-uma-dispensa-de-licitacao-sem-cotacao.md)
+  * [12.1- Como Cadastrar o Resultado de Inexigibilidade para empresa estrangeira.](servidor/manual-weblic/12.1-como-cadastrar-o-resultado-de-inexigibilidade-para-empresa-estrangeira..md)
   * [13- Configurar e Finalizar o Processo de Homologação Parcial](servidor/manual-weblic/13-configurar-e-finalizar-o-processo-de-homologacao-parcial.md)
   * [14-  Solicitar Alteração de Ata de Registro de Preços](servidor/manual-weblic/14-solicitar-alteracao-de-ata-de-registro-de-precos.md)
