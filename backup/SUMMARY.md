@@ -66,3 +66,4 @@
   * [12.1- Como Cadastrar o Resultado de Inexigibilidade para empresa estrangeira.](servidor/manual-weblic/12.1-como-cadastrar-o-resultado-de-inexigibilidade-para-empresa-estrangeira..md)
   * [13- Configurar e Finalizar o Processo de Homologação Parcial](servidor/manual-weblic/13-configurar-e-finalizar-o-processo-de-homologacao-parcial.md)
   * [14-  Solicitar Alteração de Ata de Registro de Preços](servidor/manual-weblic/14-solicitar-alteracao-de-ata-de-registro-de-precos.md)
+  * [15-  Como participar da Ata de Registro de Preços](servidor/manual-weblic/15-como-participar-da-ata-de-registro-de-precos.md)
