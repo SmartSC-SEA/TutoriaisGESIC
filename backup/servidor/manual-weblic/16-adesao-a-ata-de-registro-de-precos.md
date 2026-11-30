@@ -122,3 +122,5 @@ Término do registro da publicação. O processo encontra-se devidamente cadastr
 <div align="left"><img src="../../.gitbook/assets/Pasted image 2026-11-30 21.23.22.png" alt="" height="447" width="598"></div>
 
 Assista ao vídeo abaixo para conferir o passo a passo de como realizar este procedimento no sistema **WEBLIC**:
+
+{% embed url="https://youtu.be/bSq0ChgSZns" %}
