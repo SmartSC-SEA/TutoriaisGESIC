@@ -1,4 +1,4 @@
-# 16 -  Adesão à Ata de Registro de Preços
+# 16 -Adesão à Ata de Registro de Preços
 
 Esta funcionalidade orienta o cadastramento e a instrução da Adesão à Ata de Registro de Preços ("carona") no WEBLIC, contemplando atas de órgãos internos e externos. O fluxo automatiza o registro para atender às exigências legais, enviando os dados de forma integrada ao TCE/SC (e-Sfinge) e permitindo vincular o contrato derivado diretamente no SIGEF
 
@@ -121,3 +121,4 @@ Término do registro da publicação. O processo encontra-se devidamente cadastr
 
 <div align="left"><img src="../../.gitbook/assets/Pasted image 2026-11-30 21.23.22.png" alt="" height="447" width="598"></div>
 
+Assista ao vídeo abaixo para conferir o passo a passo de como realizar este procedimento no sistema **WEBLIC**:
