@@ -67,4 +67,4 @@
   * [13- Configurar e Finalizar o Processo de Homologação Parcial](servidor/manual-weblic/13-configurar-e-finalizar-o-processo-de-homologacao-parcial.md)
   * [14-  Solicitar Alteração de Ata de Registro de Preços](servidor/manual-weblic/14-solicitar-alteracao-de-ata-de-registro-de-precos.md)
   * [15-  Como participar da Ata de Registro de Preços](servidor/manual-weblic/15-como-participar-da-ata-de-registro-de-precos.md)
-  * [16 -  Adesão Ata de Registro de Preços](servidor/manual-weblic/16-adesao-ata-de-registro-de-precos.md)
+  * [16 -  Adesão à Ata de Registro de Preços](servidor/manual-weblic/16-adesao-a-ata-de-registro-de-precos.md)
