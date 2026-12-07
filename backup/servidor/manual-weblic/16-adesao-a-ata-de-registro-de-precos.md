@@ -116,9 +116,9 @@ Figura 1 Fluxo de Adesão
 
 <img src="../../.gitbook/assets/Pasted image 2026-12-07 17.20.21.png" alt="" height="359" width="578">
 
-Figura 2 Passo 29 - Documentos necessários
+&#x20;                                                                        Figura 2 Passo 29 - Documentos necessários
 
-
+**TUTORIAL WEBLIC**
 
 Assista ao vídeo abaixo para conferir o passo a passo de como realizar este procedimento no sistema **WEBLIC**:
 
