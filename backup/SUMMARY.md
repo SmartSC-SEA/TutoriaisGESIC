@@ -19,6 +19,7 @@
   * [7 - Fase de Julgamento/Negociação /Aceitabilidade](servidor/manual-do-pregoeiro/7-fase-de-julgamento-negociacao-aceitabilidade.md)
   * [7.1 - Inclusão dos documentos pelo licitante](servidor/manual-do-pregoeiro/7.1-inclusao-dos-documentos-pelo-licitante.md)
   * [7.2 - Fase de Julgamento/Negociação /Aceitabilidade](servidor/manual-do-pregoeiro/7.2-fase-de-julgamento-negociacao-aceitabilidade.md)
+  * [7.3 - Fase de Julgamento/Negociação /Aceitabilidade](servidor/manual-do-pregoeiro/7.3-fase-de-julgamento-negociacao-aceitabilidade.md)
   * [8 - Negociação / Habilitação / Aceitabilidade](servidor/manual-do-pregoeiro/8-negociacao-habilitacao-aceitabilidade.md)
   * [9 - Habilitar o Fornecedor](servidor/manual-do-pregoeiro/9-habilitar-o-fornecedor.md)
   * [10 - Encerrar a Etapa de Negociação](servidor/manual-do-pregoeiro/10-encerrar-a-etapa-de-negociacao.md)
