@@ -32,7 +32,7 @@
   * [17 - Anular o Pregão Eletrônico](servidor/manual-do-pregoeiro/17-anular-o-pregao-eletronico.md)
   * [18 - Legenda das situações do Pregão Eletrônico](servidor/manual-do-pregoeiro/18-legenda-das-situacoes-do-pregao-eletronico.md)
   * [19 - Como incluir Feriados e Pontos Facultativos.](servidor/manual-do-pregoeiro/19-como-incluir-feriados-e-pontos-facultativos..md)
-  * [20 - Como incluir Feriados e Pontos Facultativos.](servidor/manual-do-pregoeiro/20-como-incluir-feriados-e-pontos-facultativos..md)
+  * [20 - Relatório de Propostas Recebidas](servidor/manual-do-pregoeiro/20-relatorio-de-propostas-recebidas.md)
 * [Copy of Manual do Pregoeiro](servidor/copy-of-manual-do-pregoeiro/README.md)
   * [1 - Acessar o sistema E-LIC](servidor/copy-of-manual-do-pregoeiro/1-acessar-o-sistema-e-lic.md)
   * [2 - Recebimento de Propostas no Pregão Eletrônico](servidor/copy-of-manual-do-pregoeiro/2-recebimento-de-propostas-no-pregao-eletronico.md)
