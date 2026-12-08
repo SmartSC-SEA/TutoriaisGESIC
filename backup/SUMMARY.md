@@ -17,7 +17,7 @@
   * [5.4 - Aplicação da LC 123/2006](servidor/manual-do-pregoeiro/5.4-aplicacao-da-lc-123-2006.md)
   * [6 -Encerramento da Disputa de Lances no Pregão Eletrônico](servidor/manual-do-pregoeiro/6-encerramento-da-disputa-de-lances-no-pregao-eletronico.md)
   * [7 - Fase de Julgamento/Negociação /Aceitabilidade](servidor/manual-do-pregoeiro/7-fase-de-julgamento-negociacao-aceitabilidade.md)
-  * [7.2 - Inclusão dos documentos pelo licitante](servidor/manual-do-pregoeiro/7.2-inclusao-dos-documentos-pelo-licitante.md)
+  * [7.1 - Inclusão dos documentos pelo licitante](servidor/manual-do-pregoeiro/7.1-inclusao-dos-documentos-pelo-licitante.md)
   * [Copy of Copy of 7 - Fase de Julgamento/Negociação /Aceitabilidade](servidor/manual-do-pregoeiro/copy-of-copy-of-7-fase-de-julgamento-negociacao-aceitabilidade.md)
   * [8 - Negociação / Habilitação / Aceitabilidade](servidor/manual-do-pregoeiro/8-negociacao-habilitacao-aceitabilidade.md)
   * [9 - Habilitar o Fornecedor](servidor/manual-do-pregoeiro/9-habilitar-o-fornecedor.md)
