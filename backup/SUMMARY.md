@@ -18,7 +18,7 @@
   * [6 -Encerramento da Disputa de Lances no Pregão Eletrônico](servidor/manual-do-pregoeiro/6-encerramento-da-disputa-de-lances-no-pregao-eletronico.md)
   * [7 - Fase de Julgamento/Negociação /Aceitabilidade](servidor/manual-do-pregoeiro/7-fase-de-julgamento-negociacao-aceitabilidade.md)
   * [7.1 - Inclusão dos documentos pelo licitante](servidor/manual-do-pregoeiro/7.1-inclusao-dos-documentos-pelo-licitante.md)
-  * [Copy of Copy of 7 - Fase de Julgamento/Negociação /Aceitabilidade](servidor/manual-do-pregoeiro/copy-of-copy-of-7-fase-de-julgamento-negociacao-aceitabilidade.md)
+  * [7.2 - Fase de Julgamento/Negociação /Aceitabilidade](servidor/manual-do-pregoeiro/7.2-fase-de-julgamento-negociacao-aceitabilidade.md)
   * [8 - Negociação / Habilitação / Aceitabilidade](servidor/manual-do-pregoeiro/8-negociacao-habilitacao-aceitabilidade.md)
   * [9 - Habilitar o Fornecedor](servidor/manual-do-pregoeiro/9-habilitar-o-fornecedor.md)
   * [10 - Encerrar a Etapa de Negociação](servidor/manual-do-pregoeiro/10-encerrar-a-etapa-de-negociacao.md)
