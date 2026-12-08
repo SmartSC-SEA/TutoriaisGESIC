@@ -15,7 +15,7 @@
   * [5.2 -Autoencerramento do modo aberto Pregão Eletrônico](servidor/manual-do-pregoeiro/5.2-autoencerramento-do-modo-aberto-pregao-eletronico.md)
   * [5.3 - Disputa fechada](servidor/manual-do-pregoeiro/5.3-disputa-fechada.md)
   * [5.4 - Aplicação da LC 123/2006](servidor/manual-do-pregoeiro/5.4-aplicacao-da-lc-123-2006.md)
-  * [6 - Autoencerramento do Pregão Eletrônico](servidor/manual-do-pregoeiro/6-autoencerramento-do-pregao-eletronico.md)
+  * [6 -Encerramento da Disputa de Lances no Pregão Eletrônico](servidor/manual-do-pregoeiro/6-encerramento-da-disputa-de-lances-no-pregao-eletronico.md)
   * [7 - Encerramento da Disputa de Lances no Pregão Eletrônico](servidor/manual-do-pregoeiro/7-encerramento-da-disputa-de-lances-no-pregao-eletronico.md)
   * [8 - Negociação / Habilitação / Aceitabilidade](servidor/manual-do-pregoeiro/8-negociacao-habilitacao-aceitabilidade.md)
   * [9 - Habilitar o Fornecedor](servidor/manual-do-pregoeiro/9-habilitar-o-fornecedor.md)
