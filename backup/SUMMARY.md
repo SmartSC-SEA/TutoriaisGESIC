@@ -87,5 +87,5 @@
   * [14-  Solicitar Alteração de Ata de Registro de Preços](servidor/manual-weblic/14-solicitar-alteracao-de-ata-de-registro-de-precos.md)
   * [15-  Como participar da Ata de Registro de Preços](servidor/manual-weblic/15-como-participar-da-ata-de-registro-de-precos.md)
   * [16 -Adesão à Ata de Registro de Preços](servidor/manual-weblic/16-adesao-a-ata-de-registro-de-precos.md)
-  * [17 -Retornar à fase anterior à publicação](servidor/manual-weblic/17-retornar-a-fase-anterior-a-publicacao.md)
+  * [17 -Retorno de fases para alteração de informações](servidor/manual-weblic/17-retorno-de-fases-para-alteracao-de-informacoes.md)
   * [18 -Leilão](servidor/manual-weblic/18-leilao.md)
