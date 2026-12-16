@@ -108,7 +108,6 @@ Etapa conclusiva para envio de informações ao e-Sfinge (TCE/SC) e registro da 
 * Especificação do Ramo de Obra/Serviço de Engenharia ou Ramo da Concessão: Preencher somente se o Tipo do Objeto selecionado for "2";
 * Vinculação Licitação ou Processo/Termo: N/A (Não se aplica);
 * Tipo de pesquisa de preços: Selecione 1, 2, 3 ou 4 (conforme a metodologia utilizada);
-* Indicativo de previsão no PCA: Informe se o objeto está previsto no Plano de Contratações Anual.
 * Passo 36: Na seção Publicação do resultado da licitação no DOE-SC, insira os dados da publicação no Diário Oficial do Estado (DOE):
 * Data da publicação;
 * Edição do diário;
@@ -116,11 +115,7 @@ Etapa conclusiva para envio de informações ao e-Sfinge (TCE/SC) e registro da 
 
 Término do registro da publicação. O processo encontra-se devidamente cadastrado, instruído e finalizado no WEBLIC.
 
-Figura 1 Fluxo de Adesão
 
-<img src="../../.gitbook/assets/Pasted image 2026-12-07 17.20.21.png" alt="" height="359" width="578">
-
-&#x20;                                                                        Figura 2 Passo 29 - Documentos necessários
 
 **TUTORIAL WEBLIC**
 
