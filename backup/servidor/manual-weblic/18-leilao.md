@@ -30,6 +30,8 @@ Nesta etapa inicial, é realizada a abertura da intenção de compra e o cadastr
 * Passo 8: Selecione a natureza de despesa.
 * Passo 9: Clique em Salvar e Sair (ou Salvar e Criar novo item, caso precise adicionar mais itens ao pedido).
 
+{% embed url="https://www.youtube.com/watch?v=uF1OQSR8DU0" %}
+
 #### 2. ABA REQUISIÇÕES
 
 Nesta etapa, é realizada a formalização da requisição que será utilizada na abertura do processo de Leilão Eletrônico.
