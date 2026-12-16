@@ -36,7 +36,7 @@ Aqui, o pedido de aquisição é formalizado como uma requisição interna.
 
 * Passo 10: Clique em Incluir Requisição.
 * Passo 11: Utilize a opção Importar Pedido de Adesão para resgatar o pedido criado na etapa anterior.
-* Passo 12: No campo apropriado, informe o tipo de requisição: Adesão Ata de Registro de Preços.
+* Passo 12: No campo Tipo de Requisição, informe Leilão Eletrônico ou Presencial.
 * Passo 13: Insira o número do Processo SGPE.
 * Passo 14: Clique em Salvar.
 * Passo 15: Clique em Enviar para o SIGEF (Fluxo GGG)
