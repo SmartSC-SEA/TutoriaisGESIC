@@ -8,37 +8,15 @@ Porém, se o Edital ou o resultado da licitação já tiverem sido publicados, o
 
 Nesta etapa inicial, é realizada a abertura da intenção de compra e o cadastro detalhado dos itens.
 
-* Passo 1: Clique em Incluir e preencha as informações iniciais solicitadas:
-* Número do SGPE;
-* Órgão Promotor;
-* Unidade de Compra Promotora;
-* Órgão Requisitante;
-* Unidade de Compra Requisitante;
-* Requisitante / Centro de Custo / Setor;
-* Unidade de Compra (SIGEF);
-* Unidade Orçamentária (SIGEF);
-* Endereço de Entrega / Execução de Serviços.
-* Passo 2: Clique em Salvar.
-* Passo 3: Clique em Incluir item.
-* Passo 4: Insira o código do item ou faça uma Consulta Avançada.
-* Passo 5: Insira uma descrição complementar, se necessário.
-* Passo 6: Digite o valor de referência (valor unitário registrado na Ata).
-* Passo 7: Digite a quantidade desejada.
-* Atenção: Em caso de entrega mensal/continuada, multiplique a quantidade mensal pelo número de meses do contrato/ano.
-* Passo 8: Selecione a natureza de despesa.
-* Passo 9: Clique em Salvar e Sair (ou Salvar e Criar novo item, caso precise adicionar mais itens ao pedido).
+Caso tenha digitado algum item errado e desejar alterá-lo você deverá sempre ir retornando as fases anteriores até chegar onde deseja fazer a alteração.&#x20;
 
 #### 2. ABA REQUISIÇÕES
 
-Aqui, o pedido de aquisição é formalizado como uma requisição interna.
+Caso deseje alterar, a requisição e o pedido de aquisição deverá clicar em **REABRIR PARA EDIÇÂO.**&#x20;
 
-* Passo 10: Clique em Incluir Requisição.
-* Passo 11: Utilize a opção Importar Pedido de Adesão para resgatar o pedido criado na etapa anterior.
-* Passo 12: No campo apropriado, informe o tipo de requisição: Adesão Ata de Registro de Preços.
-* Passo 13: Insira o número do Processo SGPE.
-* Passo 14: Clique em Salvar.
-* Passo 15: Clique em Enviar para o SIGEF (Fluxo GGG)
-* Passo 16: Informe o “Número da avaliação do GGG” e a situação.
+<figure><img src="../../.gitbook/assets/image (86).png" alt=""><figcaption></figcaption></figure>
+
+
 
 #### 3. ABA PROCESSOS
 
@@ -47,7 +25,13 @@ Esta é a fase de formalização, onde o processo é efetivamente gerado e instr
 * Passo 17: Clique em Incluir Processo.
 * Passo 18: Utilize a opção Importar Requisição para buscar a requisição finalizada.
 
-Agora, navegue e preencha as subguias do processo:
+Na Aba Itens clique em DESVINCULAR REQUISIÇÃO, para fazer as alterações desse processo, ou excluir e alterar a requisição, ou o pedido de aquisição. Sempre deverá ir voltando até chegar na fase que deseja alterar ...
+
+<figure><img src="../../.gitbook/assets/image (87).png" alt=""><figcaption></figcaption></figure>
+
+#####
+
+#####
 
 ##### Guia: Processo
 
