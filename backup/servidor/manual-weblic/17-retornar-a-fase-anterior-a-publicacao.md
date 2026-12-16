@@ -1,6 +1,8 @@
-# 17 -Adesão à Ata de Registro de Preços
+# 17 -Retornar à fase anterior à publicação
 
-Esta funcionalidade orienta o cadastramento e a instrução da Adesão à Ata de Registro de Preços ("carona") no WEBLIC, contemplando atas de órgãos internos e externos. O fluxo automatiza o registro para atender às exigências legais, enviando os dados de forma integrada ao TCE/SC (e-Sfinge) e permitindo vincular o contrato derivado diretamente no SIGEF
+Caso o Edital e o resultado da licitação ainda não tenham sido publicados, você poderá retornar às fases anteriores para realizar os ajustes necessários.
+
+Porém, se o Edital ou o resultado da licitação já tiverem sido publicados, o retorno de fase deverá ser solicitado exclusivamente ao suporte técnico, pelo e-mail [**sistemas.compras@sea.sc.gov.br**](mailto:sistemas.compras@sea.sc.gov.br).
 
 #### 1. ABA PEDIDOS DE AQUISIÇÃO
 
