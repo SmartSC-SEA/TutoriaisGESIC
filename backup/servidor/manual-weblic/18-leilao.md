@@ -32,90 +32,158 @@ Nesta etapa inicial, é realizada a abertura da intenção de compra e o cadastr
 
 #### 2. ABA REQUISIÇÕES
 
-Aqui, o pedido de aquisição é formalizado como uma requisição interna.
+Nesta etapa, é realizada a formalização da requisição que será utilizada na abertura do processo de Leilão Eletrônico.
 
-* Passo 10: Clique em Incluir Requisição.
-* Passo 11: Utilize a opção Importar Pedido de Adesão para resgatar o pedido criado na etapa anterior.
-* Passo 12: No campo Tipo de Requisição, informe Leilão Eletrônico ou Presencial.
-* Passo 13: Insira o número do Processo SGPE.
-* Passo 14: Clique em Salvar.
-* Passo 15: Clique em Enviar para o SIGEF (Fluxo GGG)
-* Passo 16: Informe o “Número da avaliação do GGG” e a situação.
+**Passo 1:** Acesse a aba **Requisições** e localize a requisição previamente cadastrada.
+
+**Passo 2:** Confira as informações da requisição:
+
+* Número do processo SGPe;
+* Órgão promotor;
+* Unidade de compra;
+* Tipo de Requisição: Leilão Eletrônico.
+
+**Passo 3:** Certifique-se de que o pedido de aquisição esteja vinculado à requisição.
+
+**Passo 4:** Clique em Salvar, caso tenha realizado alguma alteração.
 
 #### 3. ABA PROCESSOS
 
-Esta é a fase de formalização, onde o processo é efetivamente gerado e instruído no sistema.
+Nesta etapa, é realizada a abertura e a configuração do processo licitatório.
 
-* Passo 17: Clique em Incluir Processo.
-* Passo 18: Utilize a opção Importar Requisição para buscar a requisição finalizada.
+**Passo 5:** Acesse a aba **Processos** e clique em Incluir Processo.
 
-Agora, navegue e preencha as subguias do processo:
+**Passo 6:** Preencha os dados gerais:
 
-##### Guia: Processo
+* Órgão promotor da licitação;
+* Unidade de compra.
 
-* Passo 19: Insira os dados da Dispensa de Licitação.
-* Observação: Se o trâmite for interno, utilize o código do SIPAC.
-* Passo 20: Preencha o Número da Dispensa e o Ano.
-* Passo 21: Selecione a Forma de Contratação.
-* Passo 22: Insira a descrição detalhada do objeto, que será enviada ao Portal de Compras e ao Tribunal de Contas (TCE).
-* Passo 23: Clique em Salvar.
+**Passo 7:** Na seção Importar Requisição, localize e selecione a requisição cadastrada anteriormente.
 
-##### Guia: Adesão a Ata de Registro de Preços
+**Passo 8:** Após importar a requisição, prossiga com o preenchimento dos dados do processo.
 
-* Passo 24: Informe o ID da Ata no PNCP (Portal Nacional de Contratações Públicas).
-* Passo 25: Selecione ou digite o Artigo e Inciso da Contratação correspondentes na legislação.
-* Passo 26: Insira a Justificativa detalhada para a adesão.
-* Passo 27: Clique em Salvar.
+#### Guia: Processo
 
-##### Guia: Itens
+**Passo 9:** Informe os dados do processo:
 
-* Passo 28: Revise e confira minuciosamente se os descritivos, quantidades e valores dos itens importados estão de acordo com as necessidades e especificações do órgão.
+* Número do edital;
+* Ano;
+* Forma de contratação;
+* Descrição detalhada do objeto.
 
-##### Guia: Publicidade
+**Atenção:** A descrição do objeto será encaminhada ao Portal de Compras e aos sistemas de controle. Portanto, deve ser preenchida de forma clara e detalhada.
 
-* Passo 29: Anexe o Aviso de Adesão a Ata de Registro de Preços utilizando o Código 08 (arquivo em PDF do despacho, termo ou ato da autoridade competente que autoriza e ratifica formalmente a adesão à ata).
-* Passo 30: Anexe os Documentos Complementares exigidos para a instrução processual, vinculando-os aos seus respectivos códigos no sistema, conforme Figura 02.
-* Passo 31: Na seção Publicação, insira os dados da publicação no Diário Oficial do Estado (DOE):
-* Data da publicação;
-* Edição do diário;
-* Número da publicação/matéria.
+**Passo 10:** Clique em Salvar.
+
+#### Guia: Leilão
+
+Nesta guia são preenchidas as informações específicas da modalidade.
+
+**Passo 11:** Na seção Configuração, informe:
+
+* **Amparo legal:** Selecione o fundamento legal correspondente. &#x20;
+* **Justificativa:** Insira a justificativa do procedimento.
+* **Modo de disputa:** Selecione uma das opções disponíveis:
+  * Aberto;
+  * Fechado;
+  * Aberto-Fechado;
+  * Fechado-Aberto.
+
+**Passo 12:** Na seção Período do Leilão, informe as datas:
+
+* Data prevista de publicação;
+* Data de início das propostas;
+* Data de fim das propostas.
+
+**Passo 13:** Clique em Salvar.
+
+#### Guia: Itens
+
+Nesta guia são apresentados os itens vinculados à requisição importada.
+
+**Passo 14:** Confira os itens, verificando:
+
+* Código;
+* Descrição;
+* Unidade de medida;
+* Quantidade;
+* Valor de referência;
+* Valor total.
+
+**Passo 15:** Confira o Tipo de Cotação, selecionando a opção correspondente ao processo, como demonstrado no vídeo.
+
+**Atenção:** Verifique se os dados dos itens estão corretos antes de prosseguir.
+
+#### Guia: Publicidade
+
+Nesta etapa são incluídos o Edital e os documentos complementares do processo.
+
+**Passo 16:** Na seção Edital, selecione o arquivo correspondente e clique em Incluir para anexá-lo ao processo.
+
+**Passo 17:** Na seção Anexos e documentos complementares, inclua os documentos necessários à instrução processual, selecionando o tipo de documento correspondente.
+
+**Passo 18:** Na seção Informações relacionadas ao e-Sfinge, preencha os campos conforme os parâmetros aplicáveis ao Leilão:
+
+* **Tipo Natureza Licitação:**&#x20;
+* **Critério de Julgamento:**&#x20;
+* **Tipo do Objeto:**&#x20;
+* **Tipo de pesquisa de preços:** Selecione a opção correspondente à metodologia utilizada.
+
+**Passo 19:** Verifique as informações e clique em Salvar configurações.
+
+#### Integração com o e-Sfinge
+
+O sistema apresenta as informações necessárias para a integração com o e-Sfinge/TCE-SC. Observe as orientações exibidas na tela para realizar os procedimentos de pré-publicação e registro do processo.
 
 #### 4. ABA RESULTADOS
 
-Nesta etapa, o fornecedor beneficiário da ata é vinculado ao processo e os itens são homologados.
+Nesta etapa são cadastrados os participantes do leilão e registrados os resultados dos itens.
 
-##### Guia: Participantes
+#### Guia: Participantes
 
-* Passo 32: Clique em Incluir e insira os dados do participante (fornecedor detentor da Ata de Registro de Preços).
+**Passo 20:** Clique em Incluir para cadastrar o participante.
 
-##### Guia: Itens
+**Passo 21:** Preencha os dados solicitados, conforme o tipo de participante:
 
-* Passo 33: Para cada item do processo, preencha os campos de homologação e clique em Salvar:
-* Resultado: Homologado;
-* Vencedor: Selecione o fornecedor participante cadastrado no passo anterior;
-* Valor unitário homologado: Informe o valor unitário registrado na Ata.
-* Nota: Repita este procedimento para todos os itens caso haja mais de um item na mesma adesão.
+* Tipo;
+* CNPJ, CPF ou identificador;
+* Razão Social ou Nome;
+* Porte;
+* Demais informações cadastrais solicitadas pelo sistema.
+
+**Passo 22:** Clique em Salvar para concluir o cadastro.
+
+#### Guia: Itens
+
+**Passo 23:** Para cada item do processo, preencha as informações de resultado:
+
+* **Resultado:** Selecione a situação correspondente;
+* **Vencedor:** Selecione o participante cadastrado anteriormente;
+* **Valor unitário homologado:** Informe o valor correspondente ao resultado do leilão.
+
+**Passo 24:** Clique em Salvar.
+
+**Atenção:** Repita o procedimento para todos os itens do processo, conforme os resultados obtidos.
 
 #### 5. ABA FINALIZAÇÃO
 
-Etapa conclusiva para envio de informações ao e-Sfinge (TCE/SC) e registro da publicação oficial do resultado.
+Nesta etapa é realizado o registro da publicação do resultado do processo no Diário Oficial do Estado de Santa Catarina.
 
-* Passo 34: Clique para Gerar extrato do DOE.
-* Passo 36: No card Informações relacionadas ao e-Sfinge, preencha os campos conforme os parâmetros abaixo:
-* Tipo Natureza Licitação: 8 - Adesão a ata de registro de Preços;
-* Critério de Julgamento: 99 - Não se Aplica;
-* Tipo do Objeto: Selecione 2, 6, 7 ou 10 (conforme a natureza do objeto);
-* Especificação do Ramo de Obra/Serviço de Engenharia ou Ramo da Concessão: Preencher somente se o Tipo do Objeto selecionado for "2";
-* Vinculação Licitação ou Processo/Termo: N/A (Não se aplica);
-* Tipo de pesquisa de preços: Selecione 1, 2, 3 ou 4 (conforme a metodologia utilizada);
-* Passo 36: Na seção Publicação do resultado da licitação no DOE-SC, insira os dados da publicação no Diário Oficial do Estado (DOE):
+**Passo 25:** Acesse a aba Finalização.
+
+**Passo 26:** Na seção Relatório do resultado do processo para publicação no DOE-SC, clique em Extrato DOE para gerar o documento.
+
+**Passo 27:** Na seção Publicação do resultado da licitação no DOE-SC, informe:
+
 * Data da publicação;
-* Edição do diário;
-* Número da publicação/matéria.
+* Edição;
+* Página.
 
-Término do registro da publicação. O processo encontra-se devidamente cadastrado, instruído e finalizado no WEBLIC.
+**Passo 28:** Após conferir os dados, clique em Publicar.
 
+Com isso, será realizado o registro da publicação do resultado da licitação no sistema WEBLIC.
 
+***
 
 **TUTORIAL WEBLIC**
 
