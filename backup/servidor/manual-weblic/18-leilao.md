@@ -126,4 +126,4 @@ Figura 1 Fluxo de Adesão
 
 Assista ao vídeo abaixo para conferir o passo a passo de como realizar este procedimento no sistema **WEBLIC**:
 
-{% embed url="https://youtu.be/RU7dAmRQlD0" %}
+{% embed url="https://youtu.be/ISM5_EH2RMQ" %}
